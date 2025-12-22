@@ -3,7 +3,7 @@
 **GraphX** is a custom graph processing accelerator designed to efficiently execute graph algorithms such as PageRank, BFS, and Connected Components using a compact, parallel instruction set architecture (ISA).  
 The project consists of two major components:
 - A **C-based Virtual Machine (VM)** implementation that simulates the ISA and executes single core graph workloads.
-- A **Verilog-based FPGA implementation** that realizes the same ISA in hardware for high-performance, multicore graph analytics.
+- A **Verilog-based FPGA implementation** that realizes the same ISA in hardware for high-performance, multicore graph analytics (Not Implemented Yet).
 
 ---
 
@@ -15,10 +15,10 @@ The system follows a **Multi-core SIMT (Single Instruction, Multiple Thread)** e
 ### Key Features
 - 64-bit fixed-length instruction format for deterministic decoding
 - Support for both integer and floating-point computation
-- Explicit parallel and synchronization control (e.g., `PARALLEL`, `BARRIER`)
+- Explicit parallel and synchronization control (e.g., `PARALLEL`, `BARRIER`) (Not Implemented Yet)
 - Register-based architecture with immediate or register-based operands
 - VM for quick iteration and testing of algorithms before hardware synthesis
-- Modular hardware backend targeting FPGA platforms such as the Basys3 or Zynq boards
+- Modular hardware backend targeting FPGA platforms such as the Basys3 or Zynq boards (Not Implemented Yet)
 
 ---
 
@@ -75,7 +75,7 @@ python helpers/asm.py {path to source} {destination}
 
 ---
 
-## FPGA Implementation (Hardware Backend)
+## FPGA Implementation (Hardware Backend) (Not Implemented Yet)
 
 The **Verilog** implementation realizes the GraphX VM in hardware for parallel graph computation. This version targets FPGA boards and is intended for low-latency, high-throughput workloads.
 
